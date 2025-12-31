@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Conferência Mega-Sena</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input { padding: 6px; width: 300px; }
+    button { padding: 6px 12px; margin-left: 5px; cursor: pointer; }
+    table { border-collapse: collapse; width: 100%; margin-top: 15px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+    th { background: #f0f0f0; }
+    .quadra { background: #cce5ff; }
+    .quina  { background: #c3e6cb; }
+    .sena   { background: #ffeeba; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<h2>🎯 Conferência Mega-Sena</h2>
+
+<label>Resultado do sorteio:</label><br>
+<input id="resultado" placeholder="Ex: 01 08 24 37 39 49">
+<button onclick="processar()">Conferir</button>
+
+<table id="tabela">
+  <thead>
+    <tr>
+      <th>Cartela</th>
+      <th>Números</th>
+      <th>Acertos</th>
+      <th>Premiação</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
